@@ -1,0 +1,113 @@
+image_id,patient_id,tumor_type,mask_pct,different_dimensions,disconnected,area_outlier,observation,decision
+82,106720,meningioma,5.1357269287109375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+83,106720,meningioma,5.1456451416015625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+146,112552,meningioma,5.438995361328125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+147,112552,meningioma,5.667877197265625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+148,112552,meningioma,5.2570343017578125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+155,113435,meningioma,4.695892333984375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+156,113435,meningioma,4.8313140869140625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+195,98241,meningioma,5.2684783935546875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+196,98241,meningioma,4.9945831298828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+209,100820,glioma,6.195068359375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+210,100820,glioma,6.31561279296875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+306,106720,meningioma,4.7328948974609375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+376,112552,meningioma,4.695892333984375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+537,106665,meningioma,4.80499267578125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+538,106665,meningioma,4.866790771484375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+541,106720,meningioma,5.3775787353515625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+610,112552,meningioma,4.938507080078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+611,112552,meningioma,4.98199462890625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+626,113435,meningioma,4.84161376953125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+627,113435,meningioma,5.724334716796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+628,113435,meningioma,5.80596923828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+629,113435,meningioma,4.91790771484375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+742,112105,glioma,7.07550048828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+743,112105,glioma,7.36083984375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+744,112105,glioma,6.5441131591796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+786,112105,glioma,6.4411163330078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+788,112105,glioma,6.3877105712890625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+793,88670,glioma,6.7413330078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+860,112105,glioma,6.407928466796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+861,112105,glioma,7.8582763671875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+862,112105,glioma,8.0413818359375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+868,88670,glioma,6.81610107421875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+869,88670,glioma,7.530975341796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+908,97609,glioma,6.12335205078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+909,97609,glioma,6.9065093994140625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+921,105936,pituitary,0.3147125244140625,False,True,False,Extra piece is only 1 pixel,"Keep, remove the extra pixel later"
+955,108931,pituitary,0.4180908203125,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+956,108931,pituitary,0.750732421875,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+957,108931,pituitary,0.7965087890625,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1037,106062,pituitary,2.1770477294921875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1038,106062,pituitary,2.045440673828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1049,107429,pituitary,2.5775909423828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1050,107429,pituitary,2.777862548828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1051,107429,pituitary,2.4871826171875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1052,107429,pituitary,2.0938873291015625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1070,108931,pituitary,0.43487548828125,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1071,108931,pituitary,0.5035400390625,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1072,108931,pituitary,0.52032470703125,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1073,108931,pituitary,0.5523681640625,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1074,108931,pituitary,2.28271484375,True,False,True,"Wide outline, also covers areas beside the pituitary","Keep, resize later; ask an expert to check the mask"
+1075,108931,pituitary,2.7008056640625,True,False,True,"Wide outline, also covers areas beside the pituitary","Keep, resize later; ask an expert to check the mask"
+1076,108931,pituitary,2.92510986328125,True,False,True,"Wide outline, also covers areas beside the pituitary","Keep, resize later; ask an expert to check the mask"
+1104,110537,pituitary,2.404022216796875,False,False,True,"Wide outline, also covers areas beside the pituitary",Keep; ask an expert to check the mask
+1105,110537,pituitary,2.6782989501953125,False,False,True,"Wide outline, also covers areas beside the pituitary",Keep; ask an expert to check the mask
+1106,110537,pituitary,2.3204803466796875,False,False,True,"Wide outline, also covers areas beside the pituitary",Keep; ask an expert to check the mask
+1164,114094,pituitary,2.3162841796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1186,107429,pituitary,2.1099090576171875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1203,108931,pituitary,0.34942626953125,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1204,108931,pituitary,0.3753662109375,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1205,108931,pituitary,0.360107421875,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1206,108931,pituitary,0.28076171875,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1207,108931,pituitary,0.24871826171875,True,False,False,"256 x 256 image, outline follows the visible tumor","Keep, resize later"
+1280,114094,pituitary,2.368927001953125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1281,114094,pituitary,2.1297454833984375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1356,104558,pituitary,2.2491455078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1357,104558,pituitary,2.52532958984375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1358,104558,pituitary,2.215576171875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1538,104558,pituitary,2.9369354248046875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1539,104558,pituitary,3.8967132568359375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1540,104558,pituitary,4.39605712890625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1541,104558,pituitary,4.266357421875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1542,104558,pituitary,3.943634033203125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1543,104558,pituitary,2.1854400634765625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1587,97461,pituitary,2.5604248046875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1588,97461,pituitary,3.143310546875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1608,98652,pituitary,2.243804931640625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1615,98871,pituitary,2.2613525390625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1624,98992,pituitary,2.973175048828125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1625,98992,pituitary,3.1810760498046875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1626,98992,pituitary,3.113555908203125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1627,98992,pituitary,2.0374298095703125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1632,98995,pituitary,2.0709991455078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1633,98995,pituitary,2.11944580078125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1726,104558,pituitary,3.02581787109375,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1727,104558,pituitary,4.00390625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1728,104558,pituitary,4.405975341796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1729,104558,pituitary,4.45709228515625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1730,104558,pituitary,4.16259765625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1731,104558,pituitary,3.66973876953125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1825,98992,pituitary,2.2319793701171875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1826,98992,pituitary,2.2777557373046875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1827,98992,pituitary,2.4402618408203125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+1938,MR049453B,glioma,7.149505615234375,False,False,True,Outline crosses the skull line on the outer side,Keep; ask an expert to check the mask
+2075,MR051644C,glioma,6.6650390625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+2132,MR053110E,glioma,6.8599700927734375,False,False,True,Outline covers the mass and a large dark area beside it,Keep; ask an expert to check the mask
+2233,MR033420,glioma,1.782989501953125,False,True,False,"Outline is around a dark area, the bright mass is outside it","Keep, remove the extra pixel later; ask an expert to check the mask"
+2368,MR040240C,glioma,6.1626434326171875,False,False,True,Outline covers the mass and a large dark area beside it,Keep; ask an expert to check the mask
+2370,MR040240C,glioma,7.0812225341796875,False,False,True,Outline covers the mass and a large dark area beside it,Keep; ask an expert to check the mask
+2379,MR040240D,glioma,6.5639495849609375,False,False,True,Outline covers the mass and a large dark area beside it,Keep; ask an expert to check the mask
+2651,MR034997,glioma,2.1930694580078125,False,True,False,Extra piece is only 1 pixel,"Keep, remove the extra pixel later"
+2758,MR032322C,glioma,1.926422119140625,False,True,False,Outline follows a smooth dark area that looks like fluid,"Keep, remove the extra pixel later; ask an expert to check the mask"
+2761,MR032322C,glioma,7.491302490234375,False,False,True,Outline follows a smooth dark area that looks like fluid,Keep; ask an expert to check the mask
+2762,MR032322C,glioma,8.307266235351562,False,False,True,Outline follows a smooth dark area that looks like fluid,Keep; ask an expert to check the mask
+2763,MR032322C,glioma,9.712600708007812,False,False,True,Outline follows a smooth dark area that looks like fluid,Keep; ask an expert to check the mask
+2764,MR032322C,glioma,6.9911956787109375,False,False,True,Outline follows a smooth dark area that looks like fluid,Keep; ask an expert to check the mask
+2765,MR032322C,glioma,7.294464111328125,False,False,True,Outline follows a smooth dark area that looks like fluid,Keep; ask an expert to check the mask
+2796,MR040240B,glioma,6.353759765625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+2989,MR051644C,glioma,8.1451416015625,False,False,True,Outline covers the mass and a large dark area beside it,Keep; ask an expert to check the mask
+3031,MR033389B,glioma,6.4464569091796875,False,False,True,"Large mask, outline follows the visible tumor",Keep
+3032,MR033389B,glioma,7.645416259765625,False,False,True,"Large mask, outline follows the visible tumor",Keep
+3033,MR033389B,glioma,7.23419189453125,False,False,True,"Large mask, outline follows the visible tumor",Keep
+3034,MR033389B,glioma,6.4411163330078125,False,False,True,"Large mask, outline follows the visible tumor",Keep

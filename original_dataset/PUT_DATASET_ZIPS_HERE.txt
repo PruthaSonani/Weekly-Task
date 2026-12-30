@@ -1,0 +1,1 @@
+Put the 4 brainTumorDataPublic ZIP files in this folder. Do not unzip them.

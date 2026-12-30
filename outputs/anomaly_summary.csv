@@ -1,0 +1,8 @@
+flag,flagged_slices
+empty_mask,0
+wrong_values,0
+size_mismatch,0
+different_dimensions,15
+disconnected,4
+area_outlier,96
+constant_image,0
